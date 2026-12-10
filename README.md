@@ -112,15 +112,3 @@ CSV loading error:
 - Ensure file path is correct
 - Ensure no Excel app is locking the file
 
-## Contributing
-- Fork repo
-- Create new branch
-- Submit PR with explanation
-
-## Contact
-If you need help customizing this dashboard or extending this project, feel free to reach out via GitHub Issues.
-This project is free to use for learning, analysis, and portfolio building.
-## Contact
-
-If you need help customizing this dashboard or extending this project, feel free to reach out via GitHub Issues.
-
